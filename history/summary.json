@@ -28,11 +28,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/api.canivoteforu.com.ico",
     "slug": "api-healthz",
     "status": "down",
-    "uptime": "94.59%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "95.84%",
-    "uptimeMonth": "94.98%",
-    "uptimeYear": "94.59%",
+    "uptime": "94.47%",
+    "uptimeDay": "91.35%",
+    "uptimeWeek": "94.61%",
+    "uptimeMonth": "94.70%",
+    "uptimeYear": "94.47%",
     "time": 328,
     "timeDay": 233,
     "timeWeek": 262,
@@ -49,7 +49,8 @@
       "2026-11-17": 63,
       "2026-11-16": 381,
       "2026-11-26": 130,
-      "2026-11-25": 289
+      "2026-11-25": 289,
+      "2026-12-01": 125
     }
   }
 ]
