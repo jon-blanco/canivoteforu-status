@@ -11,7 +11,7 @@
     "uptimeMonth": "89.12%",
     "uptimeYear": "95.79%",
     "time": 1267,
-    "timeDay": 1479,
+    "timeDay": 1468,
     "timeWeek": 863,
     "timeMonth": 595,
     "timeYear": 1267,
@@ -28,13 +28,13 @@
     "icon": "https://icons.duckduckgo.com/ip3/api.canivoteforu.com.ico",
     "slug": "api-healthz",
     "status": "down",
-    "uptime": "93.83%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "90.45%",
-    "uptimeMonth": "94.67%",
-    "uptimeYear": "93.83%",
+    "uptime": "93.78%",
+    "uptimeDay": "96.16%",
+    "uptimeWeek": "89.90%",
+    "uptimeMonth": "94.55%",
+    "uptimeYear": "93.78%",
     "time": 323,
-    "timeDay": 313,
+    "timeDay": 324,
     "timeWeek": 284,
     "timeMonth": 311,
     "timeYear": 323,
@@ -53,7 +53,8 @@
       "2026-12-01": 508,
       "2026-12-03": 262,
       "2026-12-04": 124,
-      "2026-12-06": 576
+      "2026-12-06": 576,
+      "2026-12-09": 55
     }
   }
 ]
