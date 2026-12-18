@@ -8,13 +8,13 @@
     "uptime": "96.21%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
-    "uptimeMonth": "97.85%",
+    "uptimeMonth": "98.09%",
     "uptimeYear": "96.21%",
-    "time": 1279,
-    "timeDay": 1729,
-    "timeWeek": 1541,
-    "timeMonth": 829,
-    "timeYear": 1279,
+    "time": 1274,
+    "timeDay": 750,
+    "timeWeek": 1442,
+    "timeMonth": 827,
+    "timeYear": 1274,
     "dailyMinutesDown": {
       "2026-11-18": 1044,
       "2026-11-17": 1440,
@@ -28,16 +28,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/api.canivoteforu.com.ico",
     "slug": "api-healthz",
     "status": "down",
-    "uptime": "87.19%",
+    "uptime": "87.11%",
     "uptimeDay": "78.02%",
     "uptimeWeek": "34.37%",
-    "uptimeMonth": "74.86%",
-    "uptimeYear": "87.19%",
-    "time": 327,
-    "timeDay": 294,
-    "timeWeek": 370,
-    "timeMonth": 313,
-    "timeYear": 327,
+    "uptimeMonth": "74.62%",
+    "uptimeYear": "87.11%",
+    "time": 326,
+    "timeDay": 284,
+    "timeWeek": 359,
+    "timeMonth": 310,
+    "timeYear": 326,
     "dailyMinutesDown": {
       "2026-10-28": 239,
       "2026-10-30": 1288,
@@ -63,7 +63,7 @@
       "2026-12-15": 1166,
       "2026-12-16": 562,
       "2026-12-17": 357,
-      "2026-12-18": 0
+      "2026-12-18": 105
     }
   }
 ]
