@@ -5,11 +5,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/app.canivoteforu.com.ico",
     "slug": "hosted-checker",
     "status": "up",
-    "uptime": "96.69%",
+    "uptime": "96.70%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "96.69%",
+    "uptimeYear": "96.70%",
     "time": 1276,
     "timeDay": 1477,
     "timeWeek": 1323,
@@ -27,15 +27,15 @@
     "url": "https://api.canivoteforu.com/healthz",
     "icon": "https://icons.duckduckgo.com/ip3/api.canivoteforu.com.ico",
     "slug": "api-healthz",
-    "status": "down",
-    "uptime": "87.97%",
-    "uptimeDay": "81.25%",
-    "uptimeWeek": "91.24%",
-    "uptimeMonth": "73.05%",
-    "uptimeYear": "87.97%",
+    "status": "up",
+    "uptime": "87.77%",
+    "uptimeDay": "61.73%",
+    "uptimeWeek": "87.98%",
+    "uptimeMonth": "72.30%",
+    "uptimeYear": "87.77%",
     "time": 329,
-    "timeDay": 329,
-    "timeWeek": 324,
+    "timeDay": 362,
+    "timeWeek": 323,
     "timeMonth": 328,
     "timeYear": 329,
     "dailyMinutesDown": {
@@ -68,7 +68,7 @@
       "2026-12-26": 54,
       "2026-12-28": 11,
       "2026-12-29": 340,
-      "2026-12-30": 150
+      "2026-12-30": 479
     }
   }
 ]
